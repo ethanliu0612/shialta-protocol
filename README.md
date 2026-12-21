@@ -1,6 +1,6 @@
 # 夏尔塔协议 · Shialta Protocol
 
-**HF1 P53　｜　单人 PvE 搜打撤　｜　桌面浏览器试玩版**
+**HF1 P57　｜　单人 PvE 搜打撤　｜　桌面浏览器试玩版**
 
 [进入主战区](https://ethanliu0612.github.io/shialta-protocol/)　·　[新手训练场](https://ethanliu0612.github.io/shialta-protocol/#range)　·　[自由训练场](https://ethanliu0612.github.io/shialta-protocol/#arena)
 
@@ -8,9 +8,18 @@
 
 ## 第一次进入
 
-使用支持 WebGL 2 和硬件加速的桌面版 Edge 或 Chrome。首次进入会下载约 31 MB 的分块资源。片头默认有声，浏览器限制自动播放时，点击画面或按回车开始。
+使用支持 WebGL 2 和硬件加速的桌面版 Edge 或 Chrome。首次进入会下载约 34.6 MB 的分块资源。片头默认有声，浏览器限制自动播放时，点击画面或按回车开始。
 
 先到新手训练场熟悉行动，再到独立自由训练场按 **F4** 选择武器、靶标、载具或战备试验区。训练物资不会带回主战区。主战区的进度保存在浏览器里，换设备或清理网站数据前记得导出存档。
+
+## P57 · 白脊矿运索道
+
+在白脊盐矿寻找 **E-04**。先穿戴滑轮安全带，面向平台南侧的黄色爬梯，按住 **W** 上爬，按 **S** 退下。登顶后沿黄线前进，面向钢索按一次 **E** 挂接滑轮。卷扬机会收紧钢索 5 秒，接着自动滑出。滑出前再按 **E** 可以取消。这里会触发警戒，出发前记得观察四周。
+
+- 行政楼 B2 东翼配电室可以切断地下金库的红外供电。拉闸会触发警报和广播，B4 特展环另有一件真品解锁。
+- 防空阵地、矿区输送带与回流罐、维修站和加油机更新了外观。靠墙时枪械统一向左避让，霰弹枪可在逐发装填途中开火。
+- 上车后其他载具仍有碰撞。受损部位会影响速度、防护和武器输出。战机收起起落架后可提高极速。
+- 大厅里可以从安全箱直接拖到仓库。对局内可以直接拖到脚下。商店和物品调试菜单均可用滑条选择数量。
 
 ## P53 · 前沿行政综合楼
 
@@ -32,7 +41,9 @@
 | 场景 | 按键 |
 | --- | --- |
 | 移动 | WASD 移动，Shift 冲刺，Ctrl 蹲下或滑铲，空格跳跃与翻越 |
-| 战斗 | 左键攻击，右键瞄准，R 换弹 |
+| 战斗 | 左键攻击，右键瞄准，R 换弹，Y 检视 |
+| 夜间 | K 开关手电，N 夜视 |
+| 战机 | G 收放起落架，J 切换垂直起降 |
 | 交互 | E 搜刮和操作终端，F 上下载具 |
 | 装备 | Tab 打开背包，悬停按 F 转移物品 |
 | 支援 | 长按 Alt 选择战备，轻按 Alt 打开卫星图，滚轮缩放，右键或 Esc 取消 |
@@ -40,6 +51,12 @@
 | 自由训练 | F4 区域传送与项目选择，F6 原地补给 |
 
 单机测试功能仍保留，F8 可以打开物品调试菜单。原项目名为《盐海》Salt Basin。
+
+## 音频署名
+
+部署简报、训练场与楼层广播基于 [Piper Northern English Male](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/northern_english_male/medium) 和 [OpenSLR 83](https://www.openslr.org/83/) 制作，加入了剪辑、均衡、压缩和电台或室内效果。这些新增语音按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供。
+
+卷扬机和配电室使用经剪辑与混音的 Freesound CC0 录音，感谢 [crooner](https://freesound.org/people/crooner/sounds/196403/)、[kyles](https://freesound.org/people/kyles/sounds/454148/)、[vestibule-door](https://freesound.org/people/vestibule-door/sounds/669695/)、[mpuffenbarger](https://freesound.org/people/mpuffenbarger/sounds/683808/)、[mediatheksuche](https://freesound.org/people/mediatheksuche/sounds/623712/)、[Deathscyp](https://freesound.org/people/Deathscyp/sounds/404049/) 和 [Latranz](https://freesound.org/people/Latranz/sounds/520200/)。
 
 ## 版权声明
 
