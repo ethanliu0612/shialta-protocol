@@ -2,7 +2,7 @@
 
 **HF1 P80　｜　单人 PvE 搜打撤　｜　桌面浏览器试玩版**
 
-在现有游戏站点打开首页进入主战区。在首页地址末尾加上 `#range` 进入新手训练场，或加上 `#arena` 进入自由训练场。
+**[开始试玩](https://ethanliu0612.github.io/shialta-protocol/)**　｜　[新手训练场](https://ethanliu0612.github.io/shialta-protocol/#range)　｜　[自由训练场](https://ethanliu0612.github.io/shialta-protocol/#arena)
 
 部署车的舱门一开，你就得决定这一趟带什么回来。去蓝卤天坑找一枚深蓝卤晶岩芯，还是穿过防空火力，逐座关闭核电站的冷却塔，深入地下研究所？撤离前，战利品都还在风险之中。
 
